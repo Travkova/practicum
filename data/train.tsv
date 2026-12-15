@@ -1,0 +1,89 @@
+department	priority	text
+payments	standard	Как оплатить заказ банковской картой
+payments	low	Какие способы оплаты доступны
+payments	standard	Прошу прислать чек об оплате
+payments	standard	Когда вернутся деньги за возврат заказа
+payments	high	Деньги списали дважды за один заказ
+payments	high	С карты два раза списали сумму покупки
+payments	high	Двойное списание средств при оплате заказа
+payments	high	Списали деньги но заказ не оформлен
+payments	high	Не проходит оплата картой ошибка платежа
+payments	high	Платеж отклонен деньги не вернули срочно
+payments	critical	Массовый сбой платежей у всех клиентов
+payments	critical	Никто не может оплатить заказ на сайте
+payments	critical	Все платежи заблокированы оплата не работает у всех
+payments	critical	С моей карты списывают деньги без моего согласия
+payments	critical	Несанкционированное списание денег мошенниками
+payments	low	Можно ли платить наличными или в рассрочку
+payments	standard	Нужен счет для оплаты и кассовый чек
+payments	standard	Не пришел возврат средств на карту
+delivery	low	Сколько стоит доставка в другой город
+delivery	low	Какие сроки доставки в регионы
+delivery	standard	Как изменить адрес доставки заказа
+delivery	standard	Хочу перенести дату и время доставки
+delivery	standard	Где моя посылка как отследить отправление
+delivery	standard	Уточните статус доставки заказа
+delivery	standard	Курьер опаздывает когда привезут заказ
+delivery	standard	Задержка доставки на один день
+delivery	standard	Как выбрать пункт выдачи заказов
+delivery	high	Курьер не приехал заказ просрочен на неделю
+delivery	high	Посылка потерялась срочно найдите груз
+delivery	high	Заказ не доставлен но отмечен полученным
+delivery	high	Срочно свяжитесь с курьером доставили не туда
+delivery	critical	Остановлена доставка по всей стране массовый сбой
+delivery	critical	Все пункты выдачи не работают заказы не выдают
+delivery	low	Есть ли самовывоз из магазина
+product_quality	standard	Как вернуть товар который не подошел по размеру
+product_quality	standard	Прошу обменять товар на другой размер
+product_quality	standard	Получил товар другого цвета
+product_quality	standard	В комплекте не хватает деталей
+product_quality	standard	Пришел не тот товар хочу оформить возврат
+product_quality	high	Товар поврежден разбит экран при получении
+product_quality	high	Получил бракованный товар не включается
+product_quality	high	Сломался телефон дефект батареи
+product_quality	high	В посылке разбитая кружка повреждена упаковка
+product_quality	high	Некачественная продукция истек срок годности
+product_quality	critical	Загорелся аккумулятор опасность пожара
+product_quality	critical	Товар взорвался есть пострадавшие угроза жизни
+product_quality	critical	Массовое отравление опасная партия товара
+product_quality	low	Подскажите срок гарантии на товар
+product_quality	low	Какие условия обмена и возврата товара
+tech_support	standard	Помогите восстановить пароль от личного кабинета
+tech_support	standard	Не приходит смс с кодом подтверждения
+tech_support	standard	Как изменить номер телефона в профиле
+tech_support	standard	Ошибка при регистрации аккаунта
+tech_support	standard	В приложении не отображается история заказов
+tech_support	high	Не могу войти в личный кабинет ошибка входа
+tech_support	high	При оформлении заказа ошибка 500
+tech_support	high	Приложение вылетает не открывается корзина
+tech_support	high	Не работает рабочая электронная почта
+tech_support	high	Не загружается сайт с телефона
+tech_support	critical	Сайт полностью недоступен для всех пользователей
+tech_support	critical	Массовый сбой сайт упал ошибка 503
+tech_support	critical	Мой аккаунт взломали чужой вход
+tech_support	critical	Утечка персональных данных клиентов
+tech_support	critical	Вижу чужие заказы и адреса в личном кабинете
+tech_support	critical	Все клиенты не могут оформить заказ магазин не работает
+tech_support	low	Есть ли мобильное приложение для телефона
+tech_support	low	Можно ли подключить уведомления в настройках
+other	low	Спасибо за отличное обслуживание
+other	low	Хочу оставить положительный отзыв благодарю
+other	low	Предложение о сотрудничестве и рекламе
+other	low	Подскажите часы работы магазина
+other	low	Будут ли скидки и акции
+other	low	Как узнать о поступлении товара в продажу
+other	low	Где посмотреть ассортимент и наличие
+other	standard	Хочу отменить заказ
+other	standard	Как использовать промокод на скидку
+other	standard	Не начислены бонусные баллы
+other	standard	Соедините с оператором нужна помощь
+other	standard	Отписаться от рассылки новостей
+other	high	Срочная жалоба на сотрудника требую руководителя
+other	high	Очень срочно перезвоните мне
+other	critical	Получил угрозы жизни вызовите помощь
+tech_support	critical	Чужая персональная информация видна в профиле
+tech_support	critical	В открытом доступе данные других людей и номера карт
+tech_support	critical	Персональные данные покупателей попали в сеть
+payments	critical	У всех покупателей перестали проходить платежи
+payments	critical	Платежный шлюз упал клиенты не могут оплатить
+payments	critical	Полностью не работает оплата у всех
