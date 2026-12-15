@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Вектор · Диспетчер заявок</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <div class="brand">
+          <svg viewBox="0 0 40 40" width="38" aria-hidden="true">
+            <rect width="40" height="40" rx="12" fill="#6246eb" />
+            <path d="M6 11h8l6 12 6-12h8L21 33h-2z" fill="white" />
+            <path d="M17 11h6l-3 6z" fill="#c3b9ff" /></svg
+          >Вектор
+        </div>
+        <nav>
+          <button id="queue" class="active">
+            <i data-icon="inbox"></i>Очередь</button
+          ><button id="history"><i data-icon="history"></i>История</button>
+        </nav>
+        <span id="status"></span
+        ><button
+          id="profile"
+          title="Имя диспетчера"
+          aria-label="Имя диспетчера"
+        >
+          Д
+        </button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <h1><span id="title">Очередь заявок</span> <span id="count"></span></h1>
+        <button class="primary" id="new">
+          <i data-icon="plus"></i>Новая заявка
+        </button>
+      </div>
+      <div class="layout">
+        <aside>
+          <div class="tools">
+            <label class="search"
+              ><i data-icon="search"></i
+              ><input
+                id="search"
+                type="search"
+                placeholder="Поиск по заявкам"
+                aria-label="Поиск по заявкам"
+            /></label>
+            <label class="filter"
+              ><i data-icon="sliders-horizontal"></i
+              ><select id="filter" aria-label="Фильтр по приоритету"></select
+            ></label>
+          </div>
+          <div id="list"></div>
+        </aside>
+        <article id="card"></article>
+      </div>
+    </main>
+    <dialog id="modal">
+      <form id="form">
+        <div class="row">
+          <h2 id="modalTitle"></h2>
+          <button type="button" id="close" aria-label="Закрыть">
+            <i data-icon="x"></i>
+          </button>
+        </div>
+        <div id="fields"></div>
+        <p id="error" role="alert"></p>
+        <button class="primary" id="submit"></button>
+      </form>
+    </dialog>
+    <div id="notice" role="status" hidden></div>
+  </body>
+</html>
